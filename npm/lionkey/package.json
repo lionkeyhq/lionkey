@@ -1,0 +1,26 @@
+{
+  "name": "lionkey",
+  "version": "1.0.0",
+  "description": "lionkey: your API keys, unlockable only on your own computers. https://lionkey.com.tw",
+  "homepage": "https://lionkey.com.tw",
+  "author": "lionkey by 關鍵獅科技CXN <dev@lionkey.com.tw>",
+  "license": "UNLICENSED",
+  "bin": {
+    "lionkey": "bin/lionkey.js"
+  },
+  "files": [
+    "bin",
+    "manifest.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "@lionkey/darwin-arm64": "1.0.0",
+    "@lionkey/darwin-x64": "1.0.0",
+    "@lionkey/linux-x64": "1.0.0",
+    "@lionkey/linux-arm64": "1.0.0",
+    "@lionkey/win32-x64": "1.0.0"
+  }
+}

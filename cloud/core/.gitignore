@@ -1,0 +1,3 @@
+# local test/build outputs (cx-build --out)
+.cxr*/
+bin/

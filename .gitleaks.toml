@@ -1,0 +1,14 @@
+# Test corpora contain synthetic credential-shaped fixtures by design
+# (scanner tests, WebAuthn test vectors). They are not real credentials.
+# Any finding outside these paths must block the merge.
+[extend]
+useDefault = true
+[allowlist]
+paths = [
+  'cloud/core/testdata/',
+  '_test\.go$',
+  '/tests/',
+]
+regexes = [
+  'lionkey-relabel-v1',
+]

@@ -1,0 +1,23 @@
+{
+  "schema": "lionkey.credential-catalog/1",
+  "credentials": [
+    {
+      "label": "supabase:example-storage",
+      "provider": "supabase",
+      "kind": "service_role",
+      "title": "Example storage",
+      "description": "A provider credential used for approved storage actions.",
+      "aliases": ["example", "storage", "supabase"],
+      "endpoint": "https://storage.example.invalid",
+      "project_ref": "example-project",
+      "environment": "staging",
+      "status": "active",
+      "allowed_capabilities": [
+        "supabase.health",
+        "supabase.storage.bucket.list",
+        "supabase.storage.bucket.create"
+      ],
+      "notes": "Put the value in the vault; never add it here."
+    }
+  ]
+}

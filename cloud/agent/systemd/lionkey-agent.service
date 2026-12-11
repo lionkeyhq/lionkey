@@ -1,0 +1,19 @@
+[Unit]
+Description=lionkey: sync this host's keys into the encrypted credential store
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# The machine card stays encrypted in the local vault. The credential ID must equal the name it
+# was encrypted with ("%" doubled in unit files), or systemd refuses with 243/CREDENTIALS.
+LoadCredentialEncrypted=lionkey-cloud%%3Acard-example-host:/var/lib/crux-privilege/vault/lionkey-cloud%%3Acard-example-host.cred
+ExecStart=/usr/bin/python3 -s -E /usr/local/lib/lionkey-agent/lionkey_agent.py sync --config /etc/lionkey/agent.json
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+StateDirectory=lionkey-agent
+StateDirectoryMode=0700
+ReadWritePaths=/etc/credstore.encrypted
+ProtectHome=yes
+PrivateTmp=yes

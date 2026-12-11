@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lionkey"
+version = "0.1.0"
+description = "Encrypted credential vault and approved provider-action broker"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.0,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+lionkey = "lionkey.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

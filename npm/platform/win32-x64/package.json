@@ -1,0 +1,17 @@
+{
+  "name": "@lionkey/win32-x64",
+  "version": "1.0.0",
+  "description": "lionkey binary for win32-x64. Install the \"lionkey\" package instead of this one.",
+  "homepage": "https://lionkey.com.tw",
+  "author": "lionkey by 關鍵獅科技CXN <dev@lionkey.com.tw>",
+  "license": "UNLICENSED",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "bin"
+  ]
+}

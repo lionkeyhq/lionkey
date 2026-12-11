@@ -1,0 +1,9 @@
+{
+  "url": "https://api.lionkey.com.tw",
+  "card_credential": "lionkey-cloud%3Acard-example-host",
+  "credstore_dir": "/etc/credstore.encrypted",
+  "state_dir": "/var/lib/lionkey-agent",
+  "max_offline_days": 7,
+  "warn_offline_hours": [24, 72],
+  "alert_command": ["/usr/local/sbin/lionkey-alert"]
+}

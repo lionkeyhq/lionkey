@@ -1,0 +1,913 @@
+{
+  "wordlist_sha256": "9b57701391f9f867eac0d489f711c7f4a4d88cfd44d554ce7e8f746cf28eaae6",
+  "words": [
+    {
+      "bytes_hex": "0000000000000000",
+      "n": 1,
+      "words": "acid"
+    },
+    {
+      "bytes_hex": "0000000000000000",
+      "n": 3,
+      "words": "acid-acid-acid"
+    },
+    {
+      "bytes_hex": "0000000000000000",
+      "n": 4,
+      "words": "acid-acid-acid-acid"
+    },
+    {
+      "bytes_hex": "0000000000000000",
+      "n": 6,
+      "words": "acid-acid-acid-acid-acid-acid"
+    },
+    {
+      "bytes_hex": "ffffffffffffffff",
+      "n": 1,
+      "words": "snack"
+    },
+    {
+      "bytes_hex": "ffffffffffffffff",
+      "n": 3,
+      "words": "snack-snap-colt"
+    },
+    {
+      "bytes_hex": "ffffffffffffffff",
+      "n": 4,
+      "words": "snack-snap-colt-area"
+    },
+    {
+      "bytes_hex": "ffffffffffffffff",
+      "n": 6,
+      "words": "snack-snap-colt-area-grasp-tint"
+    },
+    {
+      "bytes_hex": "0102030405060708",
+      "n": 1,
+      "words": "basil"
+    },
+    {
+      "bytes_hex": "0102030405060708",
+      "n": 3,
+      "words": "basil-same-poise"
+    },
+    {
+      "bytes_hex": "0102030405060708",
+      "n": 4,
+      "words": "basil-same-poise-aide"
+    },
+    {
+      "bytes_hex": "0102030405060708",
+      "n": 6,
+      "words": "basil-same-poise-aide-syrup-alien"
+    },
+    {
+      "bytes_hex": "0000000000000505",
+      "n": 1,
+      "words": "yolk"
+    },
+    {
+      "bytes_hex": "0000000000000505",
+      "n": 3,
+      "words": "yolk-acid-acid"
+    },
+    {
+      "bytes_hex": "0000000000000505",
+      "n": 4,
+      "words": "yolk-acid-acid-acid"
+    },
+    {
+      "bytes_hex": "0000000000000505",
+      "n": 6,
+      "words": "yolk-acid-acid-acid-acid-acid"
+    },
+    {
+      "bytes_hex": "0000000000196950",
+      "n": 1,
+      "words": "acid"
+    },
+    {
+      "bytes_hex": "0000000000196950",
+      "n": 3,
+      "words": "acid-yolk-acid"
+    },
+    {
+      "bytes_hex": "0000000000196950",
+      "n": 4,
+      "words": "acid-yolk-acid-acid"
+    },
+    {
+      "bytes_hex": "0000000000196950",
+      "n": 6,
+      "words": "acid-yolk-acid-acid-acid-acid"
+    },
+    {
+      "bytes_hex": "0000000080a52500",
+      "n": 1,
+      "words": "acid"
+    },
+    {
+      "bytes_hex": "0000000080a52500",
+      "n": 3,
+      "words": "acid-acid-yolk"
+    },
+    {
+      "bytes_hex": "0000000080a52500",
+      "n": 4,
+      "words": "acid-acid-yolk-acid"
+    },
+    {
+      "bytes_hex": "0000000080a52500",
+      "n": 6,
+      "words": "acid-acid-yolk-acid-acid-acid"
+    },
+    {
+      "bytes_hex": "0000028b440b5000",
+      "n": 1,
+      "words": "acid"
+    },
+    {
+      "bytes_hex": "0000028b440b5000",
+      "n": 3,
+      "words": "acid-acid-acid"
+    },
+    {
+      "bytes_hex": "0000028b440b5000",
+      "n": 4,
+      "words": "acid-acid-acid-yolk"
+    },
+    {
+      "bytes_hex": "0000028b440b5000",
+      "n": 6,
+      "words": "acid-acid-acid-yolk-acid-acid"
+    },
+    {
+      "bytes_hex": "923a9216b0defd74",
+      "n": 1,
+      "words": "alike"
+    },
+    {
+      "bytes_hex": "923a9216b0defd74",
+      "n": 3,
+      "words": "alike-elk-avoid"
+    },
+    {
+      "bytes_hex": "923a9216b0defd74",
+      "n": 4,
+      "words": "alike-elk-avoid-mama"
+    },
+    {
+      "bytes_hex": "923a9216b0defd74",
+      "n": 6,
+      "words": "alike-elk-avoid-mama-water-decaf"
+    },
+    {
+      "bytes_hex": "26caea478d8adf88",
+      "n": 1,
+      "words": "fit"
+    },
+    {
+      "bytes_hex": "26caea478d8adf88",
+      "n": 3,
+      "words": "fit-large-chant"
+    },
+    {
+      "bytes_hex": "26caea478d8adf88",
+      "n": 4,
+      "words": "fit-large-chant-polio"
+    },
+    {
+      "bytes_hex": "26caea478d8adf88",
+      "n": 6,
+      "words": "fit-large-chant-polio-nanny-perky"
+    },
+    {
+      "bytes_hex": "01866a6a4c96d618",
+      "n": 1,
+      "words": "manor"
+    },
+    {
+      "bytes_hex": "01866a6a4c96d618",
+      "n": 3,
+      "words": "manor-slush-shelf"
+    },
+    {
+      "bytes_hex": "01866a6a4c96d618",
+      "n": 4,
+      "words": "manor-slush-shelf-neat"
+    },
+    {
+      "bytes_hex": "01866a6a4c96d618",
+      "n": 6,
+      "words": "manor-slush-shelf-neat-bask-angel"
+    },
+    {
+      "bytes_hex": "7cdfa1388b04b373",
+      "n": 1,
+      "words": "rut"
+    },
+    {
+      "bytes_hex": "7cdfa1388b04b373",
+      "n": 3,
+      "words": "rut-arson-womb"
+    },
+    {
+      "bytes_hex": "7cdfa1388b04b373",
+      "n": 4,
+      "words": "rut-arson-womb-utter"
+    },
+    {
+      "bytes_hex": "7cdfa1388b04b373",
+      "n": 6,
+      "words": "rut-arson-womb-utter-bolt-trash"
+    },
+    {
+      "bytes_hex": "5528af14b336175c",
+      "n": 1,
+      "words": "deal"
+    },
+    {
+      "bytes_hex": "5528af14b336175c",
+      "n": 3,
+      "words": "deal-creme-cane"
+    },
+    {
+      "bytes_hex": "5528af14b336175c",
+      "n": 4,
+      "words": "deal-creme-cane-kick"
+    },
+    {
+      "bytes_hex": "5528af14b336175c",
+      "n": 6,
+      "words": "deal-creme-cane-kick-froze-emu"
+    },
+    {
+      "bytes_hex": "f193e3aed573724b",
+      "n": 1,
+      "words": "flaky"
+    },
+    {
+      "bytes_hex": "f193e3aed573724b",
+      "n": 3,
+      "words": "flaky-civic-name"
+    },
+    {
+      "bytes_hex": "f193e3aed573724b",
+      "n": 4,
+      "words": "flaky-civic-name-found"
+    },
+    {
+      "bytes_hex": "f193e3aed573724b",
+      "n": 6,
+      "words": "flaky-civic-name-found-clamp-rigor"
+    },
+    {
+      "bytes_hex": "5cabff815cdc63d1",
+      "n": 1,
+      "words": "oak"
+    },
+    {
+      "bytes_hex": "5cabff815cdc63d1",
+      "n": 3,
+      "words": "oak-lasso-liver"
+    },
+    {
+      "bytes_hex": "5cabff815cdc63d1",
+      "n": 4,
+      "words": "oak-lasso-liver-dwell"
+    },
+    {
+      "bytes_hex": "5cabff815cdc63d1",
+      "n": 6,
+      "words": "oak-lasso-liver-dwell-hull-guy"
+    },
+    {
+      "bytes_hex": "8a5461ebe69b94a5",
+      "n": 1,
+      "words": "thing"
+    },
+    {
+      "bytes_hex": "8a5461ebe69b94a5",
+      "n": 3,
+      "words": "thing-mower-aged"
+    },
+    {
+      "bytes_hex": "8a5461ebe69b94a5",
+      "n": 4,
+      "words": "thing-mower-aged-photo"
+    },
+    {
+      "bytes_hex": "8a5461ebe69b94a5",
+      "n": 6,
+      "words": "thing-mower-aged-photo-early-bush"
+    }
+  ],
+  "parse_words": [
+    {
+      "typed": "acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid-acorn-zoom-yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "ACID Acorn ZOOM yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid,acorn，zoom、yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid\tacorn  zoom - yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "  acid acorn zoom yolk  ",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid\nacorn\rzoom\u000byolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid\facorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid　acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid\u2028acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acidacorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid﻿acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid acorn zoom yo-yo",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid acorn zoom yoyo",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid acorn zoom",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid acorn zoom yolk yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid acorn yolk zoom",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acidd acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "----",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid;acorn;zoom;yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid.acorn.zoom.yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "ａｃｉｄ acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "ACİD acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolK",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolK",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolk​",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid_acorn_zoom_yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid\u2029acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": true
+    },
+    {
+      "typed": "acid᠎acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid\u0000acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "İİ acid acorn zoom yolk",
+      "want": "acid-acorn-zoom-yolk",
+      "go_ok": false
+    },
+    {
+      "typed": "acid acorn acre yolk",
+      "want": "acid-acorn-acre-yolk",
+      "go_ok": true
+    }
+  ],
+  "machine_words": [
+    {
+      "enc_pub": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+      "sign_pub": "AgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgI",
+      "words": "clean-lair-same-sedan"
+    },
+    {
+      "enc_pub": "AgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgI",
+      "sign_pub": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+      "words": "dried-romp-scold-cake"
+    },
+    {
+      "enc_pub": "evDqnApkPkPPC_t8lZpe320xhX6dD6zGwE-5kqA7MpY",
+      "sign_pub": "7jLYMTwzAoEzDki9H0vrKyaSx6iQ4w7zQPeKTSTKl4w",
+      "words": "oasis-taco-help-kilt"
+    },
+    {
+      "enc_pub": "WDOIChA2yvm2_fprXDES33kSGN6tG3X-IBXrxlL7J9w",
+      "sign_pub": "VGTOkfhRI1Kz3p6tOOXcq0fUIbd4vB2vNB8p9JrvnzE",
+      "words": "ruby-greet-rail-chief"
+    },
+    {
+      "enc_pub": "PyH3DB7f8jtYYCvbK_fExHNhyzFRDZE0f3K8_RmIRwo",
+      "sign_pub": "zyA81BtT58xQBf63S7gOYGWXRknYfRvDJ5sBakDdkeY",
+      "words": "dingy-quote-wind-colt"
+    },
+    {
+      "enc_pub": "jk4GONW9oiylbQQ_Svwkv6XGoNlJPUZUT7HtUp_pMQA",
+      "sign_pub": "U0ZqkWaHG9JgamAKS3dVSB3_FhcHm9LaJGQGeVKPW_U",
+      "words": "patio-puppy-froze-cod"
+    },
+    {
+      "enc_pub": "Ch_4zTTknG8H0woMYjf0724unN-VDfBUn5lw9qJWTJQ",
+      "sign_pub": "OamyZlXLp9FNcUNZ4x2m-R5nJR4ORNmPs-wQAEXnvyA",
+      "words": "pulp-fling-coach-chow"
+    },
+    {
+      "enc_pub": "oG8mobEaQLEWkA0yvFl3m1-NiQrTxPPRfsh7j4a8w6M",
+      "sign_pub": "qL-4fC-knC1_HfYveG-pXH_oqFgElYGSBWJtePv0ndE",
+      "words": "broom-erupt-whoop-plus"
+    }
+  ],
+  "enroll": [
+    {
+      "enc_pub": "evDqnApkPkPPC_t8lZpe320xhX6dD6zGwE-5kqA7MpY",
+      "sign_pub": "7jLYMTwzAoEzDki9H0vrKyaSx6iQ4w7zQPeKTSTKl4w",
+      "r_n": "6r8Q5DnkUTQiz0nd-Az5MAaykRtUawH31LjTCx0L1jA",
+      "nonce_m": "f2U4Q0sPVmdyofo8O296BQ",
+      "verifier_sign_pub": "I99ojGnF5N4QUnYMQJ9GsEW-3sf2t-5bknT1M6CePqk",
+      "vault_id": "b938208e075280c79308beb0f5c3cf4c4e399fe0e69fb2b90789a15e2142b933",
+      "commit": "d3c27b39444682dd3422f17c9e1593b85304ebb0d84eab9d0d16755352c32905",
+      "sas_full": "c813f2632cd5c7265e1fa8a3a139a6553da0bd6e7b91ecb082af51165cfd7b38",
+      "sas": "frame-bush-syrup-diner",
+      "confirm": "filth-void-grid"
+    },
+    {
+      "enc_pub": "WDOIChA2yvm2_fprXDES33kSGN6tG3X-IBXrxlL7J9w",
+      "sign_pub": "VGTOkfhRI1Kz3p6tOOXcq0fUIbd4vB2vNB8p9JrvnzE",
+      "r_n": "pks3LkVdHhm2qpdX45sgAUS4xFcQKElfbYETkkpKP7Q",
+      "nonce_m": "lDskMTO3pK3Zd5V6Z36btA",
+      "verifier_sign_pub": "J2-1u4MjuSiySMUFi57CILX9VGmH_3zUSEhFfXipKGg",
+      "vault_id": "f21140efef066fc1faf6521330f8f82ea3ae989a58313ab7b42eb9c7c96e8ece",
+      "commit": "d21d36e516243956d0c5074a45c8f972145e1916882f1d433d78492dd1c961ac",
+      "sas_full": "9dd5e678d2329aff9eae8f8753475ad4aecfab37fcb32ae3a7b586a3142a43ab",
+      "sas": "ajar-ajar-petal-petal",
+      "confirm": "say-punk-mate"
+    },
+    {
+      "enc_pub": "PyH3DB7f8jtYYCvbK_fExHNhyzFRDZE0f3K8_RmIRwo",
+      "sign_pub": "zyA81BtT58xQBf63S7gOYGWXRknYfRvDJ5sBakDdkeY",
+      "r_n": "7UWa8KeLLmlkUv0nka00d3RyTaDU-J4hz59JBxcrdu0",
+      "nonce_m": "ZdChs1JgUhpyG5o99GAyQA",
+      "verifier_sign_pub": "PtQqEbT464FMn7bL_GxRfZ7i4u2AJVHsq-izoLKNHF4",
+      "vault_id": "54d6c0eff59243de40fc735ba208d65c537189ea9d5348ca8f7692fdde09c15c",
+      "commit": "0dee437f7882152c443307bca92cce40140b88235cf9458228af71bba1d97ec3",
+      "sas_full": "b1c625c71395578cedb949b6c8f9886dae70d94bdc6822ab72914257a3592ad5",
+      "sas": "kept-poker-wilt-panda",
+      "confirm": "lapel-daily-slug"
+    },
+    {
+      "enc_pub": "jk4GONW9oiylbQQ_Svwkv6XGoNlJPUZUT7HtUp_pMQA",
+      "sign_pub": "U0ZqkWaHG9JgamAKS3dVSB3_FhcHm9LaJGQGeVKPW_U",
+      "r_n": "gjqshRpwARHpSZnwFSUvI2nmbBfqtuZskkm_SNb6ZVA",
+      "nonce_m": "LB3XPdsQpzo9BEjbRrQTKg",
+      "verifier_sign_pub": "bHgePp9_l1nl4qCocbqwXieD35mOKvwDrVdAVlJLP04",
+      "vault_id": "e51c1afdce965a9d10acd5360ede8573607798f774ebe8ec48e98ed66e594227",
+      "commit": "c3b6a38f366b71454225afdb6e43861f56fcd2a9e9663037942322eb0177d6ec",
+      "sas_full": "1afdd67115fb7b905f119912f3f44a9bd7399ba264853689c9da2b0ac88dc45e",
+      "sas": "frown-flame-chump-wasp",
+      "confirm": "frisk-golf-neon"
+    },
+    {
+      "enc_pub": "Ch_4zTTknG8H0woMYjf0724unN-VDfBUn5lw9qJWTJQ",
+      "sign_pub": "OamyZlXLp9FNcUNZ4x2m-R5nJR4ORNmPs-wQAEXnvyA",
+      "r_n": "yL-2c50gRggA9xHBrDZGeUD20gqsG_OlI-6x-VhuRbY",
+      "nonce_m": "swN1LGtq8tAU2MvMPs9ipg",
+      "verifier_sign_pub": "7s9qRsOgLAKBDzaC96MGzvQg8_P48QhcN-1jzWCkCLU",
+      "vault_id": "e9343c59eebc2ea82d9e14770d05b53d2e2a0fdebaeb6ac0f2a0a1646219c3db",
+      "commit": "78dd705270c92006324240b999f2d48e3cdc9b8a1a36d5a23f22938169f928f2",
+      "sas_full": "e636d3efbeb223bbc2646527f3b1f926bd32211974ae1394a8e4831979c988a4",
+      "sas": "cache-gag-tank-ashes",
+      "confirm": "coat-jumbo-sleep"
+    },
+    {
+      "enc_pub": "oG8mobEaQLEWkA0yvFl3m1-NiQrTxPPRfsh7j4a8w6M",
+      "sign_pub": "qL-4fC-knC1_HfYveG-pXH_oqFgElYGSBWJtePv0ndE",
+      "r_n": "F16MihO6LMd2-UAtqtIIE8NXk9k0k-ZBM7Hh5GC8hPE",
+      "nonce_m": "iRuTycoMXUzmuhNsTxhwMg",
+      "verifier_sign_pub": "Y9V7Io-11a3QIPyzrxMBsC_toxneZXIUP0t0Z3X71lI",
+      "vault_id": "a84f756ebb6495b2edc0a11a27bea2993d1b7e959661b88653b09dbffd0ceb96",
+      "commit": "5f8ae39f3fe6ead021a6f136925ffa86dea4455371727d3935c30255bc02acac",
+      "sas_full": "5a41908afb3b280babfd6a471607a9dfba6935fd80cdc2d48cddf37d4093dccb",
+      "sas": "grave-spied-clone-from",
+      "confirm": "debt-geek-scope"
+    },
+    {
+      "enc_pub": "4oKQhZEQS5ufXlKa9HFMDW9aLdOGob-sBevEV7oXgGg",
+      "sign_pub": "E5noRqq4TKAzycL_aK15HvlEkeu9ZLJWNCIVrhe7VKA",
+      "r_n": "w9Ss4xWBQf7gDi60COvz8HfMyYTurbbDuQDQnnLSMDc",
+      "nonce_m": "-Q8ihyuOMubQb1hgUIg77A",
+      "verifier_sign_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y",
+      "vault_id": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007",
+      "commit": "3b0cf235162b18998c8d4e5f238821fa5ea3fdcf9b45d202f769546fe5c3c2db",
+      "sas_full": "5035c79c96335b2c4286539365c28b153408289e0294ce4bca0c931bda797b91",
+      "sas": "shelf-dash-upon-rhyme",
+      "confirm": "oven-blend-patch"
+    }
+  ],
+  "texts": [
+    {
+      "name": "genesis@0",
+      "header": "lionkey-genesis-v1",
+      "values": {
+        "created": "1700000000000",
+        "enc-pub": "2OJSka0WrU00iUjKjiKO0iIvEWDmDfbf8BjDJ_uEWb4",
+        "machine": "m1",
+        "name-sha256": "ca0df2c95aa144c1d0ff2ff3c8f967fdc1de9ef0c4120b3726416701b519d619",
+        "origin": "https://example.com",
+        "passkey-cose-sha256": "a4b9bc8218a76ef1ecf5f6215497f01a79fb548555351d25249ef2257af33485",
+        "passkey-id": "passkey",
+        "registration-challenge": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "rp": "example.com",
+        "sign-pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+      },
+      "text": "lionkey-genesis-v1\nrp: example.com\norigin: https://example.com\nmachine: m1\nname-sha256: ca0df2c95aa144c1d0ff2ff3c8f967fdc1de9ef0c4120b3726416701b519d619\nenc-pub: 2OJSka0WrU00iUjKjiKO0iIvEWDmDfbf8BjDJ_uEWb4\nsign-pub: 7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y\npasskey-id: passkey\npasskey-cose-sha256: a4b9bc8218a76ef1ecf5f6215497f01a79fb548555351d25249ef2257af33485\nregistration-challenge: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\ncreated: 1700000000000\n"
+    },
+    {
+      "name": "set-recovery@1",
+      "header": "lionkey-recovery-v1",
+      "values": {
+        "issued": "1700000000000",
+        "recovery-pub": "bRN6UcRne2tje0gTjZxuWZfdwhddsRwtAMBrvqSnPE0",
+        "recovery-sign-pub": "mWDWcFy6Y_9M82yTtOBFPwkHTSy7wROCE4ytM9M4BaA",
+        "salt": "AwMDAwMDAwMDAwMDAwMDAw",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-recovery-v1\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nsalt: AwMDAwMDAwMDAwMDAwMDAw\nrecovery-pub: bRN6UcRne2tje0gTjZxuWZfdwhddsRwtAMBrvqSnPE0\nrecovery-sign-pub: mWDWcFy6Y_9M82yTtOBFPwkHTSy7wROCE4ytM9M4BaA\nissued: 1700000000000\n"
+    },
+    {
+      "name": "approval/enroll@2",
+      "header": "lionkey-approval-v1",
+      "values": {
+        "ceremony": "ceremony",
+        "commit": "3b0cf235162b18998c8d4e5f238821fa5ea3fdcf9b45d202f769546fe5c3c2db",
+        "enc-pub": "4oKQhZEQS5ufXlKa9HFMDW9aLdOGob-sBevEV7oXgGg",
+        "expires": "1700000900000",
+        "issued": "1700000000000",
+        "kind": "enroll",
+        "machine": "m2",
+        "machine-words": "omen-wing-nutty-aide",
+        "name-sha256": "29c1b289e7522195b362e44f54e05470b69ad20540ab60a18a05e5bf6951f13d",
+        "nonce-m": "-Q8ihyuOMubQb1hgUIg77A",
+        "rp": "example.com",
+        "sas": "shelf-dash-upon-rhyme",
+        "sign-pub": "E5noRqq4TKAzycL_aK15HvlEkeu9ZLJWNCIVrhe7VKA",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007",
+        "verifier": "m1"
+      },
+      "text": "lionkey-approval-v1\nkind: enroll\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\nceremony: ceremony\nmachine: m2\nname-sha256: 29c1b289e7522195b362e44f54e05470b69ad20540ab60a18a05e5bf6951f13d\nenc-pub: 4oKQhZEQS5ufXlKa9HFMDW9aLdOGob-sBevEV7oXgGg\nsign-pub: E5noRqq4TKAzycL_aK15HvlEkeu9ZLJWNCIVrhe7VKA\nmachine-words: omen-wing-nutty-aide\ncommit: 3b0cf235162b18998c8d4e5f238821fa5ea3fdcf9b45d202f769546fe5c3c2db\nnonce-m: -Q8ihyuOMubQb1hgUIg77A\nverifier: m1\nsas: shelf-dash-upon-rhyme\nissued: 1700000000000\nexpires: 1700000900000\n"
+    },
+    {
+      "name": "approval/revoke-grant@3",
+      "header": "lionkey-approval-v1",
+      "values": {
+        "issued": "1700000000000",
+        "items": "item=label",
+        "kind": "revoke-grant",
+        "nonce": "DZgCW3FgmmwNYLnoPyIhrg",
+        "rp": "example.com",
+        "target": "m2",
+        "target-fp": "6490d055d8f07868",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-approval-v1\nkind: revoke-grant\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\ntarget: m2\ntarget-fp: 6490d055d8f07868\nitems: item=label\nissued: 1700000000000\nnonce: DZgCW3FgmmwNYLnoPyIhrg\n"
+    },
+    {
+      "name": "approval/revoke-machine@4",
+      "header": "lionkey-approval-v1",
+      "values": {
+        "issued": "1700000000000",
+        "kind": "revoke-machine",
+        "nonce": "TdR-2L5u9BA0aXWWYz3mFA",
+        "rp": "example.com",
+        "target": "m2",
+        "target-fp": "6490d055d8f07868",
+        "target-words": "omen-wing-nutty-aide",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-approval-v1\nkind: revoke-machine\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\ntarget: m2\ntarget-fp: 6490d055d8f07868\ntarget-words: omen-wing-nutty-aide\nissued: 1700000000000\nnonce: TdR-2L5u9BA0aXWWYz3mFA\n"
+    },
+    {
+      "name": "recover-machine@5",
+      "header": "lionkey-recover-machine-v1",
+      "values": {
+        "effective": "1700259200000",
+        "enc-pub": "UEZ7LhK2tDZLG_lkvOPEjEbpmkqn9f7z91Gg-uG94Ng",
+        "issued": "1700000000000",
+        "machine": "r1",
+        "name-sha256": "82f3e9c695dc6b8d1b11818d5701919e286de8d47f7c3eb3100c485f79e57828",
+        "revoke": "m1",
+        "sign-pub": "leDVSg5Mpm8wHRVbxuoWqacKtZdRBH1tNEDJN4cRUUE",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-recover-machine-v1\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nmachine: r1\nname-sha256: 82f3e9c695dc6b8d1b11818d5701919e286de8d47f7c3eb3100c485f79e57828\nenc-pub: UEZ7LhK2tDZLG_lkvOPEjEbpmkqn9f7z91Gg-uG94Ng\nsign-pub: leDVSg5Mpm8wHRVbxuoWqacKtZdRBH1tNEDJN4cRUUE\nrevoke: m1\nissued: 1700000000000\neffective: 1700259200000\n"
+    },
+    {
+      "name": "freeze-recover@6",
+      "header": "lionkey-freeze-recover-v1",
+      "values": {
+        "issued": "1700000000000",
+        "machine": "r1",
+        "nonce": "SXq_xU4GUDO-wKF1y2P2Ig",
+        "recover-seq": "5",
+        "rp": "example.com",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-freeze-recover-v1\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\nrecover-seq: 5\nmachine: r1\nissued: 1700000000000\nnonce: SXq_xU4GUDO-wKF1y2P2Ig\n"
+    },
+    {
+      "name": "freeze-recover@7",
+      "header": "lionkey-freeze-recover-v1",
+      "values": {
+        "issued": "1700000000000",
+        "machine": "r1",
+        "nonce": "jgd0UREI2bdUND97riurMA",
+        "recover-seq": "5",
+        "rp": "example.com",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-freeze-recover-v1\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\nrecover-seq: 5\nmachine: r1\nissued: 1700000000000\nnonce: jgd0UREI2bdUND97riurMA\n"
+    },
+    {
+      "name": "freeze-recover@8",
+      "header": "lionkey-freeze-recover-v1",
+      "values": {
+        "issued": "1700000000000",
+        "machine": "r1",
+        "nonce": "e9oiD13da1b2RiE8fisFNQ",
+        "recover-seq": "5",
+        "rp": "example.com",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-freeze-recover-v1\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\nrecover-seq: 5\nmachine: r1\nissued: 1700000000000\nnonce: e9oiD13da1b2RiE8fisFNQ\n"
+    },
+    {
+      "name": "cancel-recover@9",
+      "header": "lionkey-cancel-recover-v1",
+      "values": {
+        "issued": "1700000000000",
+        "machine": "r1",
+        "nonce": "V5Wz5t9hALB9RG5Tvm1GGA",
+        "recover-seq": "5",
+        "rp": "example.com",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-cancel-recover-v1\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\nrecover-seq: 5\nmachine: r1\nissued: 1700000000000\nnonce: V5Wz5t9hALB9RG5Tvm1GGA\n"
+    },
+    {
+      "name": "approval/enroll2@10",
+      "header": "lionkey-approval-v1",
+      "values": {
+        "ceremony": "ceremony",
+        "commit": "23876feb319cc29ca536315abe423336b2339a0f6457a0a016a2984521f3eccd",
+        "enc-pub": "vl0UxzLycMm0WEtxank8pNZFyf3eTeKYexR8XYTcRfI",
+        "expires": "1700000900000",
+        "issued": "1700000000000",
+        "kind": "enroll2",
+        "machine": "m3",
+        "machine-words": "tummy-utter-mousy-petal",
+        "name-sha256": "153812ae5fea0b73a011bf28bd7cea93644437c3fe3260b7b2d7e1e2f9f46bde",
+        "nonce-m": "CXMiOedF_VMcUb5eMJZm4w",
+        "rp": "example.com",
+        "sign-pub": "mVxqsn71IAk8bTADI3ZmTeeoPgg7-hk-0Z8_JdAqeQo",
+        "transport": "lan",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007",
+        "verifier": "m1"
+      },
+      "text": "lionkey-approval-v1\nkind: enroll2\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\nceremony: ceremony\ntransport: lan\nmachine: m3\nname-sha256: 153812ae5fea0b73a011bf28bd7cea93644437c3fe3260b7b2d7e1e2f9f46bde\nenc-pub: vl0UxzLycMm0WEtxank8pNZFyf3eTeKYexR8XYTcRfI\nsign-pub: mVxqsn71IAk8bTADI3ZmTeeoPgg7-hk-0Z8_JdAqeQo\nmachine-words: tummy-utter-mousy-petal\ncommit: 23876feb319cc29ca536315abe423336b2339a0f6457a0a016a2984521f3eccd\nnonce-m: CXMiOedF_VMcUb5eMJZm4w\nverifier: m1\nissued: 1700000000000\nexpires: 1700000900000\n"
+    },
+    {
+      "name": "relabel@11",
+      "header": "lionkey-relabel-v1",
+      "values": {
+        "from": "openai:api",
+        "issued": "1700000000000",
+        "item": "i1",
+        "machine": "m1",
+        "to": "openai:main",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-relabel-v1\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nitem: i1\nfrom: openai:api\nto: openai:main\nmachine: m1\nissued: 1700000000000\n"
+    },
+    {
+      "name": "approval/grant",
+      "header": "lionkey-approval-v1",
+      "values": {
+        "issued": "1700000000000",
+        "items": "a1=openai:api,b2=line:family-channel-secret",
+        "kind": "grant",
+        "lasts": "until-revoked",
+        "nonce": "CQkJCQkJCQkJCQkJCQkJCQ",
+        "rp": "example.com",
+        "target": "m2",
+        "target-fp": "6490d055d8f07868",
+        "target-words": "omen-wing-nutty-aide",
+        "vault": "95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007"
+      },
+      "text": "lionkey-approval-v1\nkind: grant\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\nrp: example.com\ntarget: m2\ntarget-fp: 6490d055d8f07868\ntarget-words: omen-wing-nutty-aide\nitems: a1=openai:api,b2=line:family-channel-secret\nlasts: until-revoked\nissued: 1700000000000\nnonce: CQkJCQkJCQkJCQkJCQkJCQ\n"
+    }
+  ],
+  "log": [
+    {
+      "json": "{\"seq\":0,\"prev\":\"-\",\"type\":\"genesis\",\"text\":\"lionkey-genesis-v1\\nrp: example.com\\norigin: https://example.com\\nmachine: m1\\nname-sha256: ca0df2c95aa144c1d0ff2ff3c8f967fdc1de9ef0c4120b3726416701b519d619\\nenc-pub: 2OJSka0WrU00iUjKjiKO0iIvEWDmDfbf8BjDJ_uEWb4\\nsign-pub: 7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y\\npasskey-id: passkey\\npasskey-cose-sha256: a4b9bc8218a76ef1ecf5f6215497f01a79fb548555351d25249ef2257af33485\\nregistration-challenge: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\\ncreated: 1700000000000\\n\",\"passkeys\":[{\"id\":\"passkey\",\"cose\":\"Y29zZTp0ZXN0\"}],\"signer\":\"m1\",\"sig\":\"la49wgLkJZosF5O3coHidOJ3xxn0m1lGr3-uxDSY9wp8jU8gWWeyh6UnKY8md7eTqrFwKZaytmgoTN4BNhoTBg\"}",
+      "signing_message": "lionkey-log-v1\n0\n-\ngenesis\n95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\n92a84752e398f124111b9cad27420ee31c744e6852b81d0e9b6449902cfe4a7c\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "124bea21638d7e1d7d7680c9bcde855abbf3bb124881eb24aa0ee3b30ae2c9b1",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":1,\"prev\":\"124bea21638d7e1d7d7680c9bcde855abbf3bb124881eb24aa0ee3b30ae2c9b1\",\"type\":\"set-recovery\",\"text\":\"lionkey-recovery-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nsalt: AwMDAwMDAwMDAwMDAwMDAw\\nrecovery-pub: bRN6UcRne2tje0gTjZxuWZfdwhddsRwtAMBrvqSnPE0\\nrecovery-sign-pub: mWDWcFy6Y_9M82yTtOBFPwkHTSy7wROCE4ytM9M4BaA\\nissued: 1700000000000\\n\",\"approval\":{\"credential_id\":\"passkey\",\"authenticator_data\":\"AA\",\"client_data_json\":\"AA\",\"signature\":\"BKNzKCnk9GSSItw6OIL5uNORmy5aGvold9xZz7L7ojo\"},\"signer\":\"m1\",\"sig\":\"D1iTj_zT7CNbwg4RzeYxrEkp1Q-lFfadAKIc8u3l78Ciwkvktsr-cvbL00iPyj5dH4Mc-XUD-mQHRXs9uQvSDw\"}",
+      "signing_message": "lionkey-log-v1\n1\n124bea21638d7e1d7d7680c9bcde855abbf3bb124881eb24aa0ee3b30ae2c9b1\nset-recovery\n19787d0f79f8a8846318837c5ed1561266286a65d4d746101b9f70a44bf379c2\n23e10e63a07fbbb46e7e6a90e01bd6a7dde26ec8f75017d08bc9d3d118121704\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "b3ce97392a716b50d533c83eee8d18e8e5756adc329f145a6c49b95a4e7ead03",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":2,\"prev\":\"b3ce97392a716b50d533c83eee8d18e8e5756adc329f145a6c49b95a4e7ead03\",\"type\":\"enroll\",\"text\":\"lionkey-approval-v1\\nkind: enroll\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\nceremony: ceremony\\nmachine: m2\\nname-sha256: 29c1b289e7522195b362e44f54e05470b69ad20540ab60a18a05e5bf6951f13d\\nenc-pub: 4oKQhZEQS5ufXlKa9HFMDW9aLdOGob-sBevEV7oXgGg\\nsign-pub: E5noRqq4TKAzycL_aK15HvlEkeu9ZLJWNCIVrhe7VKA\\nmachine-words: omen-wing-nutty-aide\\ncommit: 3b0cf235162b18998c8d4e5f238821fa5ea3fdcf9b45d202f769546fe5c3c2db\\nnonce-m: -Q8ihyuOMubQb1hgUIg77A\\nverifier: m1\\nsas: shelf-dash-upon-rhyme\\nissued: 1700000000000\\nexpires: 1700000900000\\n\",\"approval\":{\"credential_id\":\"passkey\",\"authenticator_data\":\"AA\",\"client_data_json\":\"AA\",\"signature\":\"IoBE2FCugn8B15RvURG_WQWoaLF1-ri_TdAKlEBRZP8\"},\"extra\":\"w9Ss4xWBQf7gDi60COvz8HfMyYTurbbDuQDQnnLSMDc\",\"signer\":\"m1\",\"sig\":\"3sUIeZGhQ4R4pfmmZS_RtbkBWOLheCJiB2xq56NWb-IQCIOCRqYkL3qDN7HYLKKMGefd8ayB7y07uBaN_BLWDQ\"}",
+      "signing_message": "lionkey-log-v1\n2\nb3ce97392a716b50d533c83eee8d18e8e5756adc329f145a6c49b95a4e7ead03\nenroll\ned2cbff312ddde667694bf7b148677e0141083ce8bf692babceec6a069dbd608\n165bc89afa124aabcc2292ffe47a79dff90bd4dbc0f9db04d7af5ae0407dbdbb\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\n3cfd5a697599e9b9eb5b1995886ed804d202f032b4e42ac2c08403ed65b5623c\nm1",
+      "hash": "03c37e23b1776beb6044a554c7c733376b2bd65d1cdc4ee20cd0ce8c5dbe7216",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":3,\"prev\":\"03c37e23b1776beb6044a554c7c733376b2bd65d1cdc4ee20cd0ce8c5dbe7216\",\"type\":\"revoke-grant\",\"text\":\"lionkey-approval-v1\\nkind: revoke-grant\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\ntarget: m2\\ntarget-fp: 6490d055d8f07868\\nitems: item=label\\nissued: 1700000000000\\nnonce: DZgCW3FgmmwNYLnoPyIhrg\\n\",\"approval\":{\"credential_id\":\"passkey\",\"authenticator_data\":\"AA\",\"client_data_json\":\"AA\",\"signature\":\"nPtFf9dluixJFttbknVlZ3Sg8pAhZbq8fqysmBnzlP4\"},\"signer\":\"m1\",\"sig\":\"l25U6VWdXN5nlMF2cfmVLdjrK0g4PZPLWFB6emqEIoZnAPfKxkxWg9rCl0MEKbVmz24HGBbSVJnOdwzctiq-AA\"}",
+      "signing_message": "lionkey-log-v1\n3\n03c37e23b1776beb6044a554c7c733376b2bd65d1cdc4ee20cd0ce8c5dbe7216\nrevoke-grant\ne24b6c528832a9e32feba48a821924d361e5bf2b0509b0a45138115607ea1de2\n6afc10c0acc1fb46269118d5d111c6a684487e65a313c9b1fc0f40987bde1238\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "4c13dbdf3ed3f66a1dac1b381b75c7745bcd4d782cb9b9dd64914e3aaee31d8e",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":4,\"prev\":\"4c13dbdf3ed3f66a1dac1b381b75c7745bcd4d782cb9b9dd64914e3aaee31d8e\",\"type\":\"revoke-machine\",\"text\":\"lionkey-approval-v1\\nkind: revoke-machine\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\ntarget: m2\\ntarget-fp: 6490d055d8f07868\\ntarget-words: omen-wing-nutty-aide\\nissued: 1700000000000\\nnonce: TdR-2L5u9BA0aXWWYz3mFA\\n\",\"approval\":{\"credential_id\":\"passkey\",\"authenticator_data\":\"AA\",\"client_data_json\":\"AA\",\"signature\":\"Cpmg55DVr4WbEhUBz-mGK6wyy-GR8Szdu0TabYVJ6tw\"},\"signer\":\"m1\",\"sig\":\"t1KTNfGXXyhJjy3z4vtgUeOSek7CS9-Aw7TPdYD5DUA4UWJx6zpryY4T94dK2Z7wrp8vLX7WPePki5dad0JHDw\"}",
+      "signing_message": "lionkey-log-v1\n4\n4c13dbdf3ed3f66a1dac1b381b75c7745bcd4d782cb9b9dd64914e3aaee31d8e\nrevoke-machine\ne889bf02a97d5aee5333c5b92ee14045997cee6b2b2dd3ed5c4fae59f891b244\n58324cebfbfdaab4b40fafdbe4b8f57cfc0e112162704752f95c109fc0fa2379\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "ebe51064a4a23ec51426c9dd5a016e80c352644ac6116c374549ecbc18d1fded",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":5,\"prev\":\"ebe51064a4a23ec51426c9dd5a016e80c352644ac6116c374549ecbc18d1fded\",\"type\":\"recover-machine\",\"text\":\"lionkey-recover-machine-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nmachine: r1\\nname-sha256: 82f3e9c695dc6b8d1b11818d5701919e286de8d47f7c3eb3100c485f79e57828\\nenc-pub: UEZ7LhK2tDZLG_lkvOPEjEbpmkqn9f7z91Gg-uG94Ng\\nsign-pub: leDVSg5Mpm8wHRVbxuoWqacKtZdRBH1tNEDJN4cRUUE\\nrevoke: m1\\nissued: 1700000000000\\neffective: 1700259200000\\n\",\"signer\":\"recovery\",\"sig\":\"oIdO6NTJRuaWiqa1mJJVfJLa11WW6ALSX9QUGqm1-ssaCBcQI1_2ae-Vzb7pB0fpAtwhz3yaX6ocr1DF9FGfAg\"}",
+      "signing_message": "lionkey-log-v1\n5\nebe51064a4a23ec51426c9dd5a016e80c352644ac6116c374549ecbc18d1fded\nrecover-machine\n5d5ce6a259bc505606a69bffe829d1c9cac3fa48fde0b1d38d63ce0bdf88fc47\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrecovery",
+      "hash": "92815de074dd5b0550970c2901bce2f066e671253601be12217b6a4ab6ec77cc",
+      "signer_pub": "mWDWcFy6Y_9M82yTtOBFPwkHTSy7wROCE4ytM9M4BaA"
+    },
+    {
+      "json": "{\"seq\":6,\"prev\":\"92815de074dd5b0550970c2901bce2f066e671253601be12217b6a4ab6ec77cc\",\"type\":\"freeze-recover\",\"text\":\"lionkey-freeze-recover-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\nrecover-seq: 5\\nmachine: r1\\nissued: 1700000000000\\nnonce: SXq_xU4GUDO-wKF1y2P2Ig\\n\",\"signer\":\"m1\",\"sig\":\"b49U8SvwsupfQhN5uw7_vKXlRTloWMDRwQ5-o0zHDtLEX2j4GFIEE1iBU57jeDYmipSkpQcmvIxiRYB3UjqiCA\"}",
+      "signing_message": "lionkey-log-v1\n6\n92815de074dd5b0550970c2901bce2f066e671253601be12217b6a4ab6ec77cc\nfreeze-recover\nbc68899c10614b302f0053b64f29b97555ddf8d2ddc5ed8ae244a7e480306755\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "10ae914b45c6947d99af17427b0eafe98b43e3d7bd4c21127005b1cdde021788",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":7,\"prev\":\"10ae914b45c6947d99af17427b0eafe98b43e3d7bd4c21127005b1cdde021788\",\"type\":\"freeze-recover\",\"text\":\"lionkey-freeze-recover-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\nrecover-seq: 5\\nmachine: r1\\nissued: 1700000000000\\nnonce: jgd0UREI2bdUND97riurMA\\n\",\"signer\":\"m1\",\"sig\":\"J4DynZOPySQEJ9ZM0o1Ow6PQZPhCA-WPdFPCGHi1cmmq21sXiBu9oZf6OdS96HrPA1uKFYXS7-945LXbdYkPDw\"}",
+      "signing_message": "lionkey-log-v1\n7\n10ae914b45c6947d99af17427b0eafe98b43e3d7bd4c21127005b1cdde021788\nfreeze-recover\ne182561b2948baa75cc1608ab71e83c91170c476f0a062bacbd580ed558e93a2\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "b3111f8e281e41c03b59707cb7994760e6b8c8a28d41f10630d3272d15f8edc0",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":8,\"prev\":\"b3111f8e281e41c03b59707cb7994760e6b8c8a28d41f10630d3272d15f8edc0\",\"type\":\"freeze-recover\",\"text\":\"lionkey-freeze-recover-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\nrecover-seq: 5\\nmachine: r1\\nissued: 1700000000000\\nnonce: e9oiD13da1b2RiE8fisFNQ\\n\",\"approval\":{\"credential_id\":\"passkey\",\"authenticator_data\":\"AA\",\"client_data_json\":\"AA\",\"signature\":\"qPhIoGICdsxwdevsjrU1xrKpR5Z-y2J2ZD1YFEfDfhQ\"},\"signer\":\"m1\",\"sig\":\"NOlCEcuuidcBMKwokQygnRGyMc0RM8CSntZyZZ39ldlPnql2-qNUpwtHqbS_2XpchMmCi7v1InnE1kY33hNKDQ\"}",
+      "signing_message": "lionkey-log-v1\n8\nb3111f8e281e41c03b59707cb7994760e6b8c8a28d41f10630d3272d15f8edc0\nfreeze-recover\n3c96ed8775e3c7098926110f82612bd75aa0f220ffe066be0e382a9f5bfacdf2\ne45c306d0d21841b30bf46e27ba9c66e541245f151f9b1cf989e4637a4f009e5\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "48d5eecbc2561cb90579c089992a97f0068d2882693f613d6dc40cc75dff2411",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":9,\"prev\":\"48d5eecbc2561cb90579c089992a97f0068d2882693f613d6dc40cc75dff2411\",\"type\":\"cancel-recover\",\"text\":\"lionkey-cancel-recover-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\nrecover-seq: 5\\nmachine: r1\\nissued: 1700000000000\\nnonce: V5Wz5t9hALB9RG5Tvm1GGA\\n\",\"approval\":{\"credential_id\":\"passkey\",\"authenticator_data\":\"AA\",\"client_data_json\":\"AA\",\"signature\":\"fr6WXAMY9x7B-87H28mdPyMVXHFWLwXgnKaVjrRzKxA\"},\"signer\":\"m1\",\"sig\":\"x7ZeoJ853yq1KBX0mALrj07mBKCQJhJsY2BvPOzVEA8PXGkSqMMQsahc-F9OUihnQxLOiWGc-LGMbi-S-pUVCg\"}",
+      "signing_message": "lionkey-log-v1\n9\n48d5eecbc2561cb90579c089992a97f0068d2882693f613d6dc40cc75dff2411\ncancel-recover\n20e6269d6498cd646dde8c904cb6a6cb9b0b6aaeb25bc08dbf55b3ce123cc87c\nd4caa02f2bef2a49970a7374f00fa825cfe7971b48c54c2ddefdd39771ad4542\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "6b4c0f57ab58cf258d2e33e636cea3dc11b55491c9df7d1f3ea4e1a3eb7f7be8",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":10,\"prev\":\"6b4c0f57ab58cf258d2e33e636cea3dc11b55491c9df7d1f3ea4e1a3eb7f7be8\",\"type\":\"enroll\",\"text\":\"lionkey-approval-v1\\nkind: enroll2\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\nceremony: ceremony\\ntransport: lan\\nmachine: m3\\nname-sha256: 153812ae5fea0b73a011bf28bd7cea93644437c3fe3260b7b2d7e1e2f9f46bde\\nenc-pub: vl0UxzLycMm0WEtxank8pNZFyf3eTeKYexR8XYTcRfI\\nsign-pub: mVxqsn71IAk8bTADI3ZmTeeoPgg7-hk-0Z8_JdAqeQo\\nmachine-words: tummy-utter-mousy-petal\\ncommit: 23876feb319cc29ca536315abe423336b2339a0f6457a0a016a2984521f3eccd\\nnonce-m: CXMiOedF_VMcUb5eMJZm4w\\nverifier: m1\\nissued: 1700000000000\\nexpires: 1700000900000\\n\",\"approval\":{\"credential_id\":\"passkey\",\"authenticator_data\":\"AA\",\"client_data_json\":\"AA\",\"signature\":\"SjYM-VjzxRSxAAM4BjDiycKJnapLeFn3HEYsoVjgSGY\"},\"extra\":\"mmIvF2FBAbJiiCLHOiKSqi2xOER92a5SByQdohLorpw\",\"signer\":\"m1\",\"sig\":\"akY6rohZhWOhLcc9He_cP3tbYapeRMJEshYVaGZ6iBWgYrfLo2lnsPpzDuOA-qrBclHIvIcch_tw35bajfMRBA\"}",
+      "signing_message": "lionkey-log-v1\n10\n6b4c0f57ab58cf258d2e33e636cea3dc11b55491c9df7d1f3ea4e1a3eb7f7be8\nenroll\n7e06900a38cff99be2e85968bedaee5bfbe0edd58fef80f2de14f54ef0f43245\n9b33478c4321dbf47912ead4e53847d82d041d2a7a9d6d8dd644737b857ff01f\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\n8737a67af2421c2cccd089075dd2088fe2b83b9d8ab1d7b6abe8ff1816a08806\nm1",
+      "hash": "c7eb864f81c4c174f9ebe8662261509c477a836e861362bcb2d5cdd34e363602",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    },
+    {
+      "json": "{\"seq\":11,\"prev\":\"c7eb864f81c4c174f9ebe8662261509c477a836e861362bcb2d5cdd34e363602\",\"type\":\"relabel\",\"text\":\"lionkey-relabel-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nitem: i1\\nfrom: openai:api\\nto: openai:main\\nmachine: m1\\nissued: 1700000000000\\n\",\"signer\":\"m1\",\"sig\":\"fD2ZQcRgW1VQZVJ3xZXNgDb2wfl2Q8d7waZqxbyFOPZLtHd8hnQ2fYZodMzvJpqxdXZJDp5eWwe5V1ZDf1JPAg\"}",
+      "signing_message": "lionkey-log-v1\n11\nc7eb864f81c4c174f9ebe8662261509c477a836e861362bcb2d5cdd34e363602\nrelabel\n1e2f916f172183275e93458d26a7a2e0305733c604d882e776aa21d929099d7a\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+      "hash": "959a092dceac48bc68ed15d1790701a3aa633cd94441ef24c7044d656d959fda",
+      "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+    }
+  ],
+  "log_now": 1700000000000,
+  "rejected_freeze": {
+    "json": "{\"seq\":8,\"prev\":\"b3111f8e281e41c03b59707cb7994760e6b8c8a28d41f10630d3272d15f8edc0\",\"type\":\"freeze-recover\",\"text\":\"lionkey-freeze-recover-v1\\nvault: 95a899a644ff2b8b61bb8b2058dfb1431dee1a8c3ca217dbf264b737aa844007\\nrp: example.com\\nrecover-seq: 5\\nmachine: r1\\nissued: 1700000000000\\nnonce: e9oiD13da1b2RiE8fisFNQ\\n\",\"signer\":\"m1\",\"sig\":\"WZDLTnvpdSvSf0vjQK41EGLwBqcr5QLWZn7I7sEJiYB0YxPJLmSOy7k9Zsr-QeG4ppGHdMNCwVCgoNna2ie0Cg\"}",
+    "signing_message": "lionkey-log-v1\n8\nb3111f8e281e41c03b59707cb7994760e6b8c8a28d41f10630d3272d15f8edc0\nfreeze-recover\n3c96ed8775e3c7098926110f82612bd75aa0f220ffe066be0e382a9f5bfacdf2\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nm1",
+    "hash": "9b01b6060ca0714da4bca25c6b967643fa4bdb7a8add337e7797308f8b7e08bd",
+    "signer_pub": "7Kv-rTfsGsZo7eP9d7AtRihLc3UlsHPcEmwCepM3P4Y"
+  }
+}

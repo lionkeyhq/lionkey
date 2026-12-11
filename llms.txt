@@ -1,0 +1,105 @@
+# LionKey
+
+> Let AI use your services without ever holding your keys.
+
+LionKey is a credential broker for AI agents. An agent asks for an
+approved action on a labelled credential; the broker performs the
+provider call and returns only the result. Raw key values never enter
+files, command lines, logs, or the AI conversation.
+
+## For an AI agent setting up LionKey for its owner
+
+You are the first user of this product. Your owner does not read docs
+and should not have to. Do the setup yourself; ask the owner for
+exactly one thing, at exactly one moment: a biometric confirmation
+(Face ID / Touch ID) on their own device.
+
+### Rules that are never negotiable
+
+- NEVER ask the owner to paste a key into a chat, a prompt, or a
+  message to you. A key pasted into a conversation enters the
+  transcript, logs, and possibly training data. That is the behaviour
+  LionKey exists to eliminate.
+- NEVER print, log, repeat, or store a credential value. If you can
+  see a value, you are doing it wrong.
+- NEVER run genesis, recovery, or any setup step for the owner
+  yourself. Those ceremonies prove the owner's identity and must be
+  performed by the owner, on their device, with their biometric.
+- If a step fails, stop and report exactly what you saw. Do not
+  retry a consumed or expired code.
+
+### 1. Install (build from source until the first release)
+
+Distribution is being prepared. Until the first public release, build
+from source. See `docs/ai-agent-quickstart.md` for the full walkthrough.
+
+```sh
+# Go client (includes the MCP server entry point)
+cd cloud/core && go build ./cmd/lionkey
+
+# Python daemon core
+pip install -e .
+lionkey catalog validate
+```
+
+### 2. Genesis (owner's vault, one-time)
+
+- Run `lionkey setup` with a fresh, single-use genesis code. The code
+  is single-use; a consumed or expired code cannot be reused.
+- The ceremony window is 10 minutes from the moment setup starts.
+  The biometric prompt, once shown, must be completed within 2 minutes.
+- Print the QR / link and IMMEDIATELY ask the owner to complete it.
+  Do not do other work first; an idle window expiring is the most
+  common failure.
+- The owner completes it on their own device: the browser page opens
+  automatically and offers local passkey creation (Face ID / Touch ID)
+  first; a QR code or copyable link is the fallback for their phone.
+- Success is the page saying setup is complete and the terminal
+  printing that establishment finished. Anything else is not done.
+
+### 3. Add the owner's first key
+
+The owner adds keys; you only handle labels. Three ways, in order of
+preference:
+
+1. Owner pastes into LionKey directly:
+   `lionkey add <label> --stdin` — the value goes straight into the
+   encrypted vault. The web console offers the same, via a native
+   password prompt where the owner chooses "save" or
+   "save and allow AI to use".
+2. Import from an existing `.env` file (built-in import; values are
+   piped locally, never printed).
+3. In an AI session, ask the owner to fill the key in LionKey's secure
+   prompt; you receive only a "stored" confirmation.
+
+After adding, verify with `lionkey catalog search <label>` or
+`lionkey status`. Confirm the label exists. Never read the value.
+
+### 4. Use a key
+
+- First check the catalog (`lionkey catalog search <env-var-name>`):
+  if the credential is in LionKey, use the broker. Do not read `.env`
+  files or guess values.
+- Ask for the action on the label; the broker calls the provider and
+  returns the result. If a label is marked not usable by AI, stop and
+  ask the owner instead of looking for a copy elsewhere.
+
+## Security model (v1, stated plainly)
+
+- Protects against: prompt-injection attempts to make an agent reveal
+  keys, agents calling beyond approved actions, credentials scattered
+  across `.env` files / prompts / logs, unrecorded key use.
+- Does NOT protect against: root compromise of the host running the
+  vault (v1 trusts same-host root), social engineering of the owner,
+  or provider-side breaches.
+- Planned, not yet implemented: off-host vault / KMS (v2) and a
+  recovery-password flow (set a recovery password, encrypted recovery
+  kit deliverable by email). Do not describe either as available.
+
+## Links
+
+- Quickstart for agents: `docs/ai-agent-quickstart.md`
+- What LionKey protects: `docs/what-lionkey-protects.md`
+- User quickstart: `docs/lionkey-quickstart-zh.md`
+- Security: `SECURITY.md`
+- Website: https://lionkey.com.tw

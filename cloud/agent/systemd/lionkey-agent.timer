@@ -1,0 +1,11 @@
+[Unit]
+Description=periodic lionkey credential sync
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=15min
+RandomizedDelaySec=60
+Unit=lionkey-agent.service
+
+[Install]
+WantedBy=timers.target

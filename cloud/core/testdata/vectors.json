@@ -1,0 +1,15 @@
+{
+  "dek": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8",
+  "dek_wrap": "lk2.AAECAwQFBgcICQoL.RwPUGMHgxByFSJ2AveR2YpPHlSfkbklrIH7_ngF0Hq3-tOIoa3S1k5JR0Vi1AdDX",
+  "device_wrap": "lk2.sfG4QN56MkGwJ0jPmwW3TcjF6EUSmHOIF712qo6-jCs.-wrIH8b3kjGOk7FsVqPBIFErUr5cGrpSMSmSLKj3xoHk4sfhc6pbd5dx2kXBer4t",
+  "encryption_private": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8",
+  "encryption_public": "j0DFrbaPJWJK5bIU6nZ6bslNgp09e14a0bpvPiE4KF8",
+  "grant_signature": "sj6pxvNN8CRzYFsTSFsKomcxtukI789rE6D9C5H3qQ_g23qbImjjqG8ZdeUA5Oorn_pBw7WUxdUo6R4G31HsBw",
+  "item_ciphertext": "lk2.AAECAwQFBgcICQoL.L2e6d6qSLsHaj4F9XxswKYireRA-",
+  "item_signature": "1Va_z0fEXIAeUVwF0qXMz7UN5pZBGEM5VfIzZqMLm6c28vXMjYxBk_kcNN3_NX5nwGL5tiWlWaIrmSeH1X3BDg",
+  "nonce": "AAECAwQFBgcICQoL",
+  "recovery_code": "AAAQ-EAYE-AUDA-OCAJ-BIFQ-YDIO-B4",
+  "recovery_key": "qaG2VyGx9FaCroqCKnjal9Ekc75McCNYr7SZTOVvDXo",
+  "signing_public": "Kay64UG8yvCyLhqU000LxzYeUm0L_hLIl5S8kyKWbdc",
+  "signing_seed": "ICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj8"
+}
