@@ -1,10 +1,14 @@
 {
   "name": "@lionkey/linux-arm64",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "lionkey binary for linux-arm64. Install the \"lionkey\" package instead of this one.",
   "homepage": "https://lionkey.com.tw",
   "author": "lionkey by 關鍵獅科技CXN <dev@lionkey.com.tw>",
-  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lionkeyhq/lionkey.git"
+  },
+  "license": "Apache-2.0",
   "os": [
     "linux"
   ],
@@ -12,6 +16,12 @@
     "arm64"
   ],
   "files": [
-    "bin"
-  ]
+    "bin",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

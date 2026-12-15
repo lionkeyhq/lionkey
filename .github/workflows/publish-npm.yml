@@ -1,0 +1,313 @@
+# LionKey npm release: build five platform packages + main package, then
+# stage-publish them via npm trusted publishing (OIDC). Nothing goes live
+# until a maintainer approves the staged packages on npmjs.com with 2FA.
+#
+# Prerequisites (owner, one-time, per package on npmjs.com):
+#   Package Settings -> Trusted Publisher -> GitHub Actions
+#     Organization: lionkeyhq   Repository: lionkey
+#     Workflow filename: publish-npm.yml
+#     Allowed action: npm stage publish (do NOT allow direct npm publish)
+#   The package must already exist on npm before a trusted publisher can be
+#   configured. Packages that do not exist yet must be created first by the
+#   owner (see SPEC-1.0.1.md section 6 for the exact order).
+#
+# Do NOT add an NPM_TOKEN / NODE_AUTH_TOKEN secret: a token would take
+# precedence over OIDC and defeat trusted publishing.
+
+name: Publish npm (staged)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to build and stage (e.g. 1.0.1)"
+        required: true
+        default: "1.0.1"
+        type: string
+      skip_packages:
+        description: "Comma-separated platform keys to skip staging (first release only, e.g. linux-x64,win32-x64)"
+        required: false
+        default: ""
+        type: string
+
+# Default: read-only. Only the stage job may mint an OIDC token.
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-npm
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and pack
+    runs-on: ubuntu-latest # GitHub-hosted runner (required for trusted publishing)
+    timeout-minutes: 30
+    env:
+      VERSION: ${{ inputs.version }}
+      SKIP_PACKAGES: ${{ inputs.skip_packages }}
+      CGO_ENABLED: "0"
+      GOTOOLCHAIN: local
+      GOENV: "off"
+      GOWORK: "off"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Validate version input
+        run: |
+          if ! printf '%s' "$VERSION" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$'; then
+            echo "Invalid version: $VERSION" >&2
+            exit 1
+          fi
+
+      - name: Validate ref and skip_packages input
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "Refusing to run from $GITHUB_REF; publish workflow runs from main only." >&2
+            exit 1
+          fi
+          if [ -n "$SKIP_PACKAGES" ]; then
+            IFS=',' read -ra items <<< "$SKIP_PACKAGES"
+            for item in "${items[@]}"; do
+              case "$item" in
+                darwin-arm64|darwin-x64|linux-arm64|linux-x64|win32-x64) ;;
+                *) echo "Invalid skip_packages entry: '$item'" >&2; exit 1 ;;
+              esac
+            done
+          fi
+          echo "Ref: $GITHUB_REF  SHA: $GITHUB_SHA  Skip: ${SKIP_PACKAGES:-<none>}"
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.26.12" # pinned; cloud/core/go.mod requires go 1.26.0
+          check-latest: false
+          cache: false # release builds must not restore a build cache
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.22.1" # pinned to match local packing environment
+
+      - name: Install pinned npm (staged publishing needs >= 11.15.0)
+        run: |
+          npm install -g npm@11.15.0
+          node --version
+          npm --version
+
+      - name: Verify modules and run product tests
+        working-directory: cloud/core
+        run: |
+          go mod download
+          go mod verify
+          go test ./...
+
+      - name: Assert license fields and LICENSE/NOTICE copies are committed
+        run: |
+          fail=0
+          for pkg in npm/lionkey/package.json npm/platform/*/package.json; do
+            lic=$(node -p "require('./$pkg').license")
+            if [ "$lic" != "Apache-2.0" ]; then
+              echo "$pkg license is '$lic', expected Apache-2.0" >&2
+              fail=1
+            fi
+          done
+          for dir in npm/lionkey/ npm/platform/*/; do
+            for f in LICENSE NOTICE THIRD_PARTY_NOTICES; do
+              if ! cmp -s "$f" "$dir$f"; then
+                echo "$dir$f missing or differs from repo-root $f" >&2
+                fail=1
+              fi
+            done
+          done
+          exit $fail
+
+      - name: Cross-compile five platform binaries
+        working-directory: cloud/core
+        run: |
+          build() {
+            key=$1; goos=$2; goarch=$3; out=$4
+            mkdir -p "$(dirname "$out")"
+            echo "== build $key GOOS=$goos GOARCH=$goarch"
+            GOOS=$goos GOARCH=$goarch go build -trimpath -buildvcs=false \
+              -ldflags "-s -w -buildid= -X main.version=$VERSION" \
+              -o "$out" ./cmd/lionkey
+            chmod 755 "$out"
+          }
+          root="$GITHUB_WORKSPACE"
+          build darwin-arm64 darwin  arm64 "$root/npm/platform/darwin-arm64/bin/lionkey"
+          build darwin-x64   darwin  amd64 "$root/npm/platform/darwin-x64/bin/lionkey"
+          build linux-x64    linux   amd64 "$root/npm/platform/linux-x64/bin/lionkey"
+          build linux-arm64  linux   arm64 "$root/npm/platform/linux-arm64/bin/lionkey"
+          build win32-x64    windows amd64 "$root/npm/platform/win32-x64/bin/lionkey.exe"
+
+      - name: Generate manifest and check packages
+        run: |
+          committed=$(node -p "require('./npm/lionkey/package.json').version")
+          if [ "$committed" != "$VERSION" ]; then
+            echo "Input version $VERSION != committed package.json version $committed" >&2
+            exit 1
+          fi
+          node npm/scripts/gen-manifest.mjs "$VERSION"
+          node npm/scripts/check-packages.mjs --require-binaries
+          # Only the generated manifest may differ from the committed tree.
+          git diff --exit-code -- . ':!npm/lionkey/manifest.json' ':!npm/platform/*/bin/*' || {
+            echo "Unexpected working-tree changes after gen-manifest" >&2
+            git diff --stat
+            exit 1
+          }
+
+      - name: Smoke-test linux-x64 binary version
+        run: |
+          out=$(./npm/platform/linux-x64/bin/lionkey --version)
+          echo "$out"
+          [ "$out" = "lionkey $VERSION" ]
+
+      # npm pack does not normalize modes to fixed values; umask differences
+      # (e.g. 0007 locally) leak into tar headers and change integrity.
+      # Normalize explicitly so CI tarballs match the local reference build.
+      - name: Normalize file modes before pack
+        run: |
+          set -euo pipefail
+          umask 022
+          for d in npm/lionkey npm/platform/*; do
+            find "$d" -type d -exec chmod 755 {} +
+            find "$d" -type f -exec chmod 644 {} +
+          done
+          chmod 755 npm/lionkey/bin/lionkey.js
+          chmod 755 npm/platform/*/bin/lionkey npm/platform/win32-x64/bin/lionkey.exe
+
+      - name: Pack tarballs and record checksums
+        run: |
+          mkdir -p dist
+          for dir in npm/platform/darwin-arm64 npm/platform/darwin-x64 \
+                     npm/platform/linux-arm64 npm/platform/linux-x64 \
+                     npm/platform/win32-x64 npm/lionkey; do
+            (cd "$dir" && npm pack --pack-destination "$GITHUB_WORKSPACE/dist")
+          done
+          cd dist
+          ls -l
+          sha256sum *.tgz | tee SHA256SUMS.txt
+          : > INTEGRITY.txt
+          for f in *.tgz; do
+            printf '%s  sha512-%s\n' "$f" \
+              "$(openssl dgst -sha512 -binary "$f" | openssl base64 -A)" >> INTEGRITY.txt
+          done
+          cat INTEGRITY.txt
+          {
+            echo "## LionKey npm $VERSION tarballs"
+            echo
+            echo '```'
+            cat SHA256SUMS.txt
+            cat INTEGRITY.txt
+            echo '```'
+            echo "Compare INTEGRITY.txt against npmjs.com Staged Packages before approving."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Assert tarball modes
+        run: |
+          set -euo pipefail
+          for t in dist/*.tgz; do
+            tar -tvzf "$t" | awk -v t="$t" '
+              { want = ($NF ~ /^package\/bin\//) ? "-rwxr-xr-x" : "-rw-r--r--"
+                if ($1 != want) { print "MODE MISMATCH", t, $1, $NF; bad=1 } }
+              END { exit bad }'
+          done
+          echo "All tarball modes OK (bin 0755, rest 0644)"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lionkey-npm-${{ inputs.version }}
+          path: |
+            dist/*.tgz
+            dist/SHA256SUMS.txt
+            dist/INTEGRITY.txt
+          retention-days: 7
+          if-no-files-found: error
+
+  stage:
+    name: Stage publish via OIDC
+    needs: build
+    runs-on: ubuntu-latest # GitHub-hosted runner (required for trusted publishing)
+    timeout-minutes: 15
+    # GitHub environment "npm-publish": required reviewers + main branch only.
+    # The pause lets the owner compare CI integrity against the local build
+    # (and, on first release, manually create linux-x64/win32-x64) before
+    # anything is staged. The npm trusted publisher must name this environment.
+    environment: npm-publish
+    permissions:
+      id-token: write # mint the OIDC token npm trusted publishing checks
+      contents: read
+    env:
+      VERSION: ${{ inputs.version }}
+      SKIP_PACKAGES: ${{ inputs.skip_packages }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lionkey-npm-${{ inputs.version }}
+          path: dist
+
+      - name: Verify tarball checksums from the build job
+        working-directory: dist
+        run: sha256sum -c SHA256SUMS.txt
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.22.1" # pinned to match local packing environment
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Install pinned npm (staged publishing needs >= 11.15.0)
+        run: |
+          npm install -g npm@11.15.0
+          node --version
+          npm --version
+
+      # No NODE_AUTH_TOKEN / NPM_TOKEN anywhere: npm exchanges the GitHub
+      # OIDC token for a short-lived, package-scoped credential.
+      - name: Verify skipped packages already on registry match this build
+        if: inputs.skip_packages != ''
+        working-directory: dist
+        run: |
+          IFS=',' read -ra items <<< "$SKIP_PACKAGES"
+          for key in "${items[@]}"; do
+            expected=$(grep "lionkey-$key-$VERSION.tgz" INTEGRITY.txt | awk '{print $2}')
+            actual=$(npm view "@lionkey/$key@$VERSION" dist.integrity)
+            echo "@lionkey/$key@$VERSION expected=$expected actual=$actual"
+            if [ -z "$expected" ] || [ "$actual" != "$expected" ]; then
+              echo "Skipped package @lionkey/$key@$VERSION integrity mismatch; refusing to stage." >&2
+              exit 1
+            fi
+          done
+
+      - name: Stage five platform packages first
+        working-directory: dist
+        run: |
+          for key in darwin-arm64 darwin-x64 linux-arm64 linux-x64 win32-x64; do
+            case ",$SKIP_PACKAGES," in
+              *",$key,"*)
+                echo "== SKIP @lionkey/$key@$VERSION (already published by owner; see SPEC-1.0.1.md section 6)"
+                continue
+                ;;
+            esac
+            echo "== stage @lionkey/$key@$VERSION"
+            npm stage publish "./lionkey-$key-$VERSION.tgz" --access public
+          done
+
+      - name: Stage main package last
+        working-directory: dist
+        run: npm stage publish "./lionkey-$VERSION.tgz" --access public --tag next
+
+      - name: Approval instructions
+        run: |
+          {
+            echo "## Staged: LionKey npm $VERSION"
+            echo
+            echo "Ref: $GITHUB_REF  SHA: $GITHUB_SHA  Skip: ${SKIP_PACKAGES:-<none>}"
+            echo
+            echo "npm stage list/view/approve cannot use OIDC; run them locally logged in."
+            echo "Approve on npmjs.com -> Staged Packages:"
+            echo "1. Download staged tarballs (npm stage download) and sha256sum them against SHA256SUMS.txt."
+            echo "2. Approve the five @lionkey/* platform packages first (one 2FA if batch approval is available)."
+            echo "3. Verify each dist.integrity matches INTEGRITY.txt from the build job."
+            echo "4. Mac smoke test, then approve the main lionkey package (staged with --tag next; move latest after clean-environment test)."
+          } >> "$GITHUB_STEP_SUMMARY"
