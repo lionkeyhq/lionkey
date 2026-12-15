@@ -1,30 +1,30 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "binaries": {
     "darwin-arm64": {
       "package": "@lionkey/darwin-arm64",
       "file": "bin/lionkey",
-      "sha256": ""
+      "sha256": "4589ecefd25df5641acb990d5a3a1da61d90aa81e10bdbf09ef998e014194003"
     },
     "darwin-x64": {
       "package": "@lionkey/darwin-x64",
       "file": "bin/lionkey",
-      "sha256": ""
+      "sha256": "9e07d2d3d51227bf0588ed9090fd60e8462b18e2a0c07d40ff1515877914fd4b"
     },
     "linux-x64": {
       "package": "@lionkey/linux-x64",
       "file": "bin/lionkey",
-      "sha256": ""
+      "sha256": "a2aa3b7981c738013e32ba031d0e065eedfaee9e5bbfd0ca2d8ce24efeb24efe"
     },
     "linux-arm64": {
       "package": "@lionkey/linux-arm64",
       "file": "bin/lionkey",
-      "sha256": ""
+      "sha256": "641dc2838410052c7af0165d22a8a519d4f6d892b4edb08320a87f1b97359382"
     },
     "win32-x64": {
       "package": "@lionkey/win32-x64",
       "file": "bin/lionkey.exe",
-      "sha256": ""
+      "sha256": "02fa421d377db193583aaa304b52becfbcb641d42723acf7f24becfeae132e57"
     }
   }
 }
