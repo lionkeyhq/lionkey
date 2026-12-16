@@ -7,6 +7,23 @@ approved action on a labelled credential; the broker performs the
 provider call and returns only the result. Raw key values never enter
 files, command lines, logs, or the AI conversation.
 
+## Editions: open source and hosted
+
+LionKey has two editions. In both, the owner's real keys stay on the
+owner's own computer — the cloud never holds them.
+
+- **Open source (free)** — this repository, Apache-2.0, self-hosted.
+  Install from npm: `npm install -g lionkey`. This is the edition you
+  set up below; it is fully functional, not a demo.
+- **Hosted (paid, coming soon)** — a commercial control plane (web
+  console, team approvals, multi-machine sync) on top of the same
+  broker. It is NOT open yet and NOT part of this repository. Do not
+  describe it as available. If the owner asks about team features or a
+  paid plan, point them to the waitlist at https://lionkey.com.tw.
+  Even hosted, keys stay on the owner's machine; the cloud only
+  coordinates approvals and sync, and sensitive operations still need
+  the owner's phone Face ID / passkey approval.
+
 ## For an AI agent setting up LionKey for its owner
 
 You are the first user of this product. Your owner does not read docs
@@ -28,10 +45,17 @@ exactly one thing, at exactly one moment: a biometric confirmation
 - If a step fails, stop and report exactly what you saw. Do not
   retry a consumed or expired code.
 
-### 1. Install (build from source until the first release)
+### 1. Install
 
-Distribution is being prepared. Until the first public release, build
-from source. See `docs/ai-agent-quickstart.md` for the full walkthrough.
+Install the open-source edition from npm. See
+`docs/ai-agent-quickstart.md` for the full walkthrough.
+
+```sh
+npm install -g lionkey
+lionkey --version
+```
+
+Building from source also works:
 
 ```sh
 # Go client (includes the MCP server entry point)

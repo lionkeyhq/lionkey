@@ -22,6 +22,25 @@ key from the agent entirely:
   the actions you mark sensitive.
 - **Audit trail** — every use is recorded locally.
 
+## Editions: open source and hosted
+
+LionKey comes in two editions. In both, **your real keys stay on your own
+computer** — the cloud never holds them. The difference is the control
+plane around the broker.
+
+- **Open source (free)** — this repository, Apache-2.0. Self-hosted:
+  install from npm (`npm install -g lionkey`), run the broker yourself,
+  approve sensitive actions with your passkey. Everything in this repo —
+  broker, approval signing, local audit — is the real security mechanism,
+  not a crippled demo.
+- **Hosted (paid, coming soon)** — a commercial control plane on top of
+  the same broker: web console, team approvals, multi-machine sync.
+  The hosted service is not part of this repository and is not open yet;
+  join the waitlist at [lionkey.com.tw](https://lionkey.com.tw). Even in
+  the hosted edition, keys stay on your machine — the cloud only
+  coordinates approvals and sync, and sensitive operations still need
+  your phone's Face ID / passkey approval.
+
 ## Components in this repository
 
 | Path | What it is |
@@ -41,8 +60,14 @@ are all here.
 
 ## Quick start
 
-> Distribution is being prepared. Until the first public release, build from
-> source:
+Install the open-source edition from npm:
+
+```sh
+npm install -g lionkey
+lionkey --version
+```
+
+Or build from source:
 
 ```sh
 # Go client (includes MCP server)
